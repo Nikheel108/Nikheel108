@@ -74,7 +74,8 @@
 
 **Data, Databases & AI**
 
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,sqlite,supabase,pandas,numpy,sklearn" alt="PostgreSQL, MongoDB, SQLite, Supabase, Pandas, NumPy, and scikit-learn" />
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,sqlite,supabase,sklearn" alt="PostgreSQL, MongoDB, SQLite, Supabase, and scikit-learn" />
+<img src="https://skills.syvixor.com/api/icons?i=pandas,numpy" alt="Pandas and NumPy" />
 
 **Tools & DevOps**
 
