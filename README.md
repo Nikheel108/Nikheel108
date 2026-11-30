@@ -66,20 +66,43 @@
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,cpp" alt="Python, JavaScript, TypeScript, and C++" />
+<p align="center">
+  <a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" alt="Python" height="48" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" alt="JavaScript" height="48" /></a>
+  <a href="https://www.typescriptlang.org/"><img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" height="48" /></a>
+  <a href="https://isocpp.org/"><img src="https://skillicons.dev/icons?i=cpp" alt="C++" height="48" /></a>
+</p>
 
 **Application & Backend Development**
 
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,flask,vite" alt="React, Node.js, Express, Flask, and Vite" />
+<p align="center">
+  <a href="https://react.dev/"><img src="https://skillicons.dev/icons?i=react" alt="React" height="48" /></a>
+  <a href="https://nodejs.org/"><img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" height="48" /></a>
+  <a href="https://expressjs.com/"><img src="https://skillicons.dev/icons?i=express" alt="Express" height="48" /></a>
+  <a href="https://flask.palletsprojects.com/"><img src="https://skillicons.dev/icons?i=flask" alt="Flask" height="48" /></a>
+  <a href="https://vite.dev/"><img src="https://skillicons.dev/icons?i=vite" alt="Vite" height="48" /></a>
+</p>
 
 **Data, Databases & AI**
 
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,sqlite,supabase,sklearn" alt="PostgreSQL, MongoDB, SQLite, Supabase, and scikit-learn" />
-<img src="https://skills.syvixor.com/api/icons?i=pandas,numpy" alt="Pandas and NumPy" />
+<p align="center">
+  <a href="https://www.postgresql.org/"><img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" height="48" /></a>
+  <a href="https://www.mongodb.com/"><img src="https://skillicons.dev/icons?i=mongodb" alt="MongoDB" height="48" /></a>
+  <a href="https://www.sqlite.org/"><img src="https://skillicons.dev/icons?i=sqlite" alt="SQLite" height="48" /></a>
+  <a href="https://supabase.com/"><img src="https://skillicons.dev/icons?i=supabase" alt="Supabase" height="48" /></a>
+  <a href="https://pandas.pydata.org/"><img src="https://skills.syvixor.com/api/icons?i=pandas" alt="Pandas" height="48" /></a>
+  <a href="https://numpy.org/"><img src="https://skills.syvixor.com/api/icons?i=numpy" alt="NumPy" height="48" /></a>
+  <a href="https://scikit-learn.org/"><img src="https://skillicons.dev/icons?i=sklearn" alt="scikit-learn" height="48" /></a>
+</p>
 
 **Tools & DevOps**
 
-<img src="https://skillicons.dev/icons?i=git,github,linux,streamlit" alt="Git, GitHub, Linux, and Streamlit" />
+<p align="center">
+  <a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" alt="Git" height="48" /></a>
+  <a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" height="48" /></a>
+  <a href="https://www.kernel.org/"><img src="https://skillicons.dev/icons?i=linux" alt="Linux" height="48" /></a>
+  <a href="https://streamlit.io/"><img src="https://skillicons.dev/icons?i=streamlit" alt="Streamlit" height="48" /></a>
+</p>
 
 </div>
 
@@ -144,7 +167,9 @@
 ## Contribution activity
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Nikheel108&bg_color=0d1117&color=67e8f9&line=8b5cf6&point=ffffff&area=true&hide_border=true" alt="Contribution activity graph for Nikheel108" width="100%" />
+  <a href="https://github.com/Nikheel108?tab=overview#js-contribution-activity">
+    <img src="https://ghchart.rshah.org/67e8f9/Nikheel108" alt="Contribution activity graph for Nikheel108" width="100%" />
+  </a>
 </div>
 
 <div align="center">
