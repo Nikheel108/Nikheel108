@@ -30,7 +30,7 @@
       </ul>
     </td>
     <td width="42%" align="center" valign="middle">
-      <img src="./assets/readme/about-console.svg" alt="Terminal and neural network illustration" width="420" />
+      <img src="./assets/readme/Nikheel C K.png" alt="Terminal and neural network illustration" width="420" />
     </td>
   </tr>
 </table>
