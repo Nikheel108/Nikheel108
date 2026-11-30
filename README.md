@@ -160,14 +160,6 @@
 
 ---
 
-## Contribution activity
-
-<div align="center">
-  <a href="https://github.com/Nikheel108?tab=overview#js-contribution-activity">
-    <img src="https://ghchart.rshah.org/67e8f9/Nikheel108" alt="Contribution activity graph for Nikheel108" width="100%" />
-  </a>
-</div>
-
 <div align="center">
   <sub>Build deliberately. Learn continuously. Ship things that matter.</sub>
 </div>
