@@ -3,11 +3,11 @@
 
   <br />
 
-  <h1>Hi 👋, I'm Nikheel</h1>
-  <h3>Backend Developer&nbsp; | &nbsp;AI/ML Engineer</h3>
+  <h1>Hi 👋, I'm Nikheel C Khadakabhavi</h1>
+  <h3>Backend Developer &nbsp;|&nbsp; AI/ML Engineer &nbsp;|&nbsp; Automation & Systems Builder</h3>
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2800&pause=900&color=67E8F9&center=true&vCenter=true&width=620&lines=Building+scalable+backend+systems;Developing+intelligent+AI+solutions;Engineering+real-world+applications;Exploring+systems+and+embedded+technologies" alt="Typing animation showing Nikheel's engineering interests" />
+    <img src="https://demolab.com" alt="Typing animation showing Nikheel's engineering interests" />
   </a>
 
   <p>Designing practical software where dependable systems meet useful intelligence.</p>
@@ -20,13 +20,13 @@
 <table>
   <tr>
     <td width="58%" valign="top">
-      <p>I’m a developer focused on turning ideas into working, end-to-end products. My projects sit at the intersection of backend engineering, data-driven applications, and AI-assisted workflows.</p>
-      <p>I enjoy thinking through the parts that make software useful in practice: clear APIs, reliable data flows, thoughtful interfaces, and systems that can grow beyond a prototype.</p>
+      <p>I’m a developer and <strong>B.Tech AI & ML undergraduate</strong> focused on turning ideas into working, end-to-end products. My projects sit at the intersection of backend engineering, autonomous AI agents, and data-driven applications.</p>
+      <p>I enjoy thinking through the parts that make software useful in practice: clean APIs, reliable data flows, thoughtful interfaces, and systems that scale beyond a prototype.</p>
       <p><strong>Current focus</strong></p>
       <ul>
-        <li>Building Python tools and AI-assisted workflows for education and productivity.</li>
-        <li>Exploring full-stack TypeScript applications with React, Node.js, and data services.</li>
-        <li>Experimenting with machine-learning applications for risk prediction, health, and sustainability.</li>
+        <li>Designing autonomous AI agents, RAG systems, and automated workflows using <strong>Python</strong>, <strong>Google Gemini</strong>, and <strong>n8n</strong>.</li>
+        <li>Building full-stack applications with <strong>TypeScript</strong>, <strong>React</strong>, <strong>Node.js</strong>, and modern cloud databases.</li>
+        <li>Developing practical machine-learning tools for risk prediction, healthcare, and sustainability.</li>
       </ul>
     </td>
     <td width="42%" align="center" valign="middle">
@@ -43,12 +43,20 @@
   <a href="https://github.com/Nikheel108">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" height="34" />
   </a>
-  &nbsp;&nbsp;&nbsp;
+  &nbsp;&nbsp;
+  <a href="https://linkedin.com">
+    <img src="https://shields.io" alt="LinkedIn" height="34" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://researchgate.net">
+    <img src="https://shields.io" alt="ResearchGate" height="34" />
+  </a>
+  &nbsp;&nbsp;
   <a href="mailto:nikhilkhadakabhavi@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" height="34" />
   </a>
 </p>
-<p align="center"><sub>Open to thoughtful conversations about software, AI, and building useful things.</sub></p>
+<p align="center"><sub>Open to thoughtful conversations about software engineering, AI agents, and building useful things.</sub></p>
 
 ---
 
@@ -58,19 +66,19 @@
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=python,javascript,typescript&theme=dark" alt="Python, JavaScript, and TypeScript" />
+<img src="https://skillicons.dev" alt="Python, JavaScript, TypeScript, and C++" />
 
-**Application development**
+**Application & Backend Development**
 
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,flask&theme=dark" alt="React, Node.js, Express, and Flask" />
+<img src="https://skillicons.dev" alt="React, Node.js, Express, Flask, and Vite" />
 
-**Data and AI**
+**Data, Databases & AI**
 
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,sqlite,pandas,numpy,sklearn&theme=dark" alt="PostgreSQL, MongoDB, SQLite, Pandas, NumPy, and scikit-learn" />
+<img src="https://skillicons.dev" alt="PostgreSQL, MongoDB, SQLite, Supabase, Pandas, NumPy, and scikit-learn" />
 
-**Tools**
+**Tools & DevOps**
 
-<img src="https://skillicons.dev/icons?i=git,github,streamlit&theme=dark" alt="Git, GitHub, and Streamlit" />
+<img src="https://skillicons.dev" alt="Git, GitHub, Linux, and Streamlit" />
 
 </div>
 
@@ -81,26 +89,38 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Nikheel108/Moodle-Agent">Moodle-Agent</a></h3>
-      <p>An intelligent assignment workflow with Moodle synchronization, local SQLite tracking, Gemini-powered drafting, and a Streamlit dashboard.</p>
-      <sub>Python · Streamlit · SQLite · Google Gemini</sub>
+      <h3><a href="https://github.com/Nikheel108/Moodle-Agent">🎓 Universal Assignment Agent (Moodle-Agent)</a></h3>
+      <p>A hybrid CLI & Streamlit command center that syncs LMS courses via REST APIs, tracks deadlines offline in SQLite, drafts structured breakdowns with Gemini Flash, and exports/submits PDFs natively.</p>
+      <sub>Python · Streamlit · SQLite · Google Gemini · REST APIs</sub>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Nikheel108/PlantCare_AI">PlantCare AI</a></h3>
-      <p>A plant-care platform combining health monitoring, disease analysis, a conversational assistant, and automated watering workflows.</p>
+      <h3><a href="https://github.com/Nikheel108/PlantCare_AI">🌱 PlantCare AI</a></h3>
+      <p>A full-stack plant-care platform combining health monitoring, disease analysis, a conversational AI assistant, and automated watering workflows.</p>
       <sub>React · TypeScript · Node.js · Express · MongoDB · Gemini</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Nikheel108/coastal-area-risk-prediction">Coastal Area Risk Prediction</a></h3>
-      <p>A Streamlit application that combines real-time weather data with an XGBoost model to estimate coastal risk and explain predictions.</p>
-      <sub>Python · XGBoost · Pandas · NumPy · SHAP</sub>
+      <h3><a href="https://github.com/Nikheel108/coastal-area-risk-prediction">🌊 Coastal Area Risk Prediction</a></h3>
+      <p>An interactive Streamlit application that combines real-time weather data with an XGBoost model to estimate coastal environmental risk and explain predictions using SHAP.</p>
+      <sub>Python · XGBoost · Pandas · NumPy · SHAP · Streamlit</sub>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Nikheel108/CarboNIL">CarboNIL</a></h3>
-      <p>A TypeScript React application for exploring and presenting carbon-footprint data through an interactive interface.</p>
+      <h3><a href="https://github.com/Nikheel108/CarboNIL">🌍 CarboNIL</a></h3>
+      <p>A TypeScript and React web application for tracking, analyzing, and presenting carbon-footprint metrics through a clean, responsive dashboard.</p>
       <sub>React · TypeScript · Vite · Supabase</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com">🩺 Healthcare Assistant</a></h3>
+      <p>An AI-powered medical and wellness assistant designed to help users organize health queries and receive structured, accessible insights.</p>
+      <sub>Python · AI/ML · NLP</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com">📚 SDG EduPulseAI</a></h3>
+      <p>A personalized AI learning assistant aligned with UN Sustainable Development Goal 4 (Quality Education) to support adaptive student learning.</p>
+      <sub>HTML · JavaScript · AI Education</sub>
     </td>
   </tr>
 </table>
