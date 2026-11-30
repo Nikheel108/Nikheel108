@@ -7,7 +7,7 @@
   <h3>Backend Developer &nbsp;|&nbsp; AI/ML Engineer &nbsp;|&nbsp; Automation & Systems Builder</h3>
 
   <a href="https://git.io/typing-svg">
-    <img src="https://demolab.com" alt="Typing animation showing Nikheel's engineering interests" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=67E8F9&center=true&vCenter=true&width=600&lines=Backend+Development;AI%2FML+Engineering;Automation+%26+Systems+Building" alt="Typing animation showing Nikheel's engineering interests" />
   </a>
 
   <p>Designing practical software where dependable systems meet useful intelligence.</p>
@@ -45,11 +45,11 @@
   </a>
   &nbsp;&nbsp;
   <a href="https://linkedin.com">
-    <img src="https://shields.io" alt="LinkedIn" height="34" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="34" />
   </a>
   &nbsp;&nbsp;
   <a href="https://researchgate.net">
-    <img src="https://shields.io" alt="ResearchGate" height="34" />
+    <img src="https://img.shields.io/badge/ResearchGate-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white" alt="ResearchGate" height="34" />
   </a>
   &nbsp;&nbsp;
   <a href="mailto:nikhilkhadakabhavi@gmail.com">
@@ -66,19 +66,19 @@
 
 **Languages**
 
-<img src="https://skillicons.dev" alt="Python, JavaScript, TypeScript, and C++" />
+<img src="https://skillicons.dev/icons?i=python,js,ts,cpp" alt="Python, JavaScript, TypeScript, and C++" />
 
 **Application & Backend Development**
 
-<img src="https://skillicons.dev" alt="React, Node.js, Express, Flask, and Vite" />
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,flask,vite" alt="React, Node.js, Express, Flask, and Vite" />
 
 **Data, Databases & AI**
 
-<img src="https://skillicons.dev" alt="PostgreSQL, MongoDB, SQLite, Supabase, Pandas, NumPy, and scikit-learn" />
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,sqlite,supabase,pandas,numpy,sklearn" alt="PostgreSQL, MongoDB, SQLite, Supabase, Pandas, NumPy, and scikit-learn" />
 
 **Tools & DevOps**
 
-<img src="https://skillicons.dev" alt="Git, GitHub, Linux, and Streamlit" />
+<img src="https://skillicons.dev/icons?i=git,github,linux,streamlit" alt="Git, GitHub, Linux, and Streamlit" />
 
 </div>
 
